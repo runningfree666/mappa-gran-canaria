@@ -44,7 +44,7 @@
   "bot": "https://t.me/grancabariantnbot?start=sec_lp_poema",
   "osm": "https://www.openstreetmap.org/way/678609025",
   "foto": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/17._Dezember_2017_Er%C3%B6ffung_des_Aquariums_Poema_del_Mar._02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/17._Dezember_2017_Er%C3%B6ffung_des_Aquariums_Poema_del_Mar._02.jpg/500px-17._Dezember_2017_Er%C3%B6ffung_des_Aquariums_Poema_del_Mar._02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "autore": "Holger Uwe Schmitt",
    "licenza": "CC BY-SA 4.0",
    "pagina": "https://commons.wikimedia.org/wiki/File:17._Dezember_2017_Er%C3%B6ffung_des_Aquariums_Poema_del_Mar._02.jpg"
@@ -95,7 +95,7 @@
   "bot": "https://t.me/grancabariantnbot?start=sec_lp_canteras",
   "osm": "https://www.openstreetmap.org/way/30598416",
   "foto": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Las_Palmas_Playa_de_las_Canteras.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Las_Palmas_Playa_de_las_Canteras.jpg/500px-Las_Palmas_Playa_de_las_Canteras.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "autore": "Uwe Barghaan",
    "licenza": "CC BY 3.0",
    "pagina": "https://commons.wikimedia.org/wiki/File:Las_Palmas_Playa_de_las_Canteras.jpg"
@@ -364,7 +364,7 @@
   "bot": "https://t.me/grancabariantnbot?start=sec_nw_valle",
   "osm": "https://www.openstreetmap.org/node/1400793505",
   "foto": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Valle_de_Agaete_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Valle_de_Agaete_-_panoramio.jpg/500px-Valle_de_Agaete_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "autore": "Toni Teror",
    "licenza": "CC BY 3.0",
    "pagina": "https://commons.wikimedia.org/wiki/File:Valle_de_Agaete_-_panoramio.jpg"
@@ -379,7 +379,13 @@
   "lat": 28.041339,
   "lon": -15.721685,
   "bot": "https://t.me/grancabariantnbot?start=parco_tamadaba",
-  "osm": "https://www.openstreetmap.org/way/254870805"
+  "osm": "https://www.openstreetmap.org/way/254870805",
+  "foto": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Pinar_de_Tamadaba_I.JPG/500px-Pinar_de_Tamadaba_I.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "autore": "Hecsuag",
+   "licenza": "CC BY-SA 3.0 es",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Pinar_de_Tamadaba_I.JPG"
+  }
  },
  {
   "id": "anden_verde",
@@ -469,7 +475,13 @@
   "lat": 28.044782,
   "lon": -15.661599,
   "bot": "https://t.me/grancabariantnbot?start=parco_risco_caido",
-  "osm": "https://www.openstreetmap.org/node/4737113830"
+  "osm": "https://www.openstreetmap.org/node/4737113830",
+  "foto": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Risco_Ca%C3%ADdo_20191231_134857.jpg/500px-Risco_Ca%C3%ADdo_20191231_134857.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "autore": "Sino Yu",
+   "licenza": "CC0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Risco_Ca%C3%ADdo_20191231_134857.jpg"
+  }
  },
  {
   "id": "pilancones",
@@ -759,7 +771,7 @@
   "bot": "https://t.me/grancabariantnbot?start=sec_s_mogan",
   "osm": "https://www.openstreetmap.org/way/52656886",
   "foto": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Puerto_de_mogan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Puerto_de_mogan.jpg/500px-Puerto_de_mogan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "autore": "Smtunli,  Svein-Magne Tunli - http://www.tunliweb.no/SM/English/sm_eng.htm",
    "licenza": "CC BY-SA 3.0",
    "pagina": "https://commons.wikimedia.org/wiki/File:Puerto_de_mogan.jpg"
@@ -872,7 +884,7 @@
   "bot": "https://t.me/grancabariantnbot?start=sec_e_telde",
   "osm": "https://www.openstreetmap.org/node/1278759573",
   "foto": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Csm_Gran-Canaria-La-Garita-_52199cf1f0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Csm_Gran-Canaria-La-Garita-_52199cf1f0.jpg/500px-Csm_Gran-Canaria-La-Garita-_52199cf1f0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "autore": "Soniahmoreno",
    "licenza": "CC BY-SA 4.0",
    "pagina": "https://commons.wikimedia.org/wiki/File:Csm_Gran-Canaria-La-Garita-_52199cf1f0.jpg"
@@ -889,7 +901,7 @@
   "bot": "https://t.me/grancabariantnbot?start=sec_e_pozo",
   "osm": "https://www.openstreetmap.org/way/241380729",
   "foto": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Pozo_Izquierdo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Pozo_Izquierdo.jpg/500px-Pozo_Izquierdo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "autore": "Luomomi",
    "licenza": "CC0",
    "pagina": "https://commons.wikimedia.org/wiki/File:Pozo_Izquierdo.jpg"
@@ -1375,6 +1387,12 @@
    "fonte": "https://www.wikiloc.com/hiking-trails/gran-canaria-guigui-tasartico-31037786",
    "durata": "3 h 40 min",
    "difficolta": "difficile"
+  },
+  "foto": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/GC_Tasartico-G%C3%BCiG%C3%BCi-matkarada3.jpg/500px-GC_Tasartico-G%C3%BCiG%C3%BCi-matkarada3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "autore": "Oktoober",
+   "licenza": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:GC_Tasartico-G%C3%BCiG%C3%BCi-matkarada3.jpg"
   }
  },
  {
@@ -1386,7 +1404,13 @@
   "lat": 28.037514,
   "lon": -15.45785,
   "bot": "https://t.me/grancabariantnbot?start=trek_bandama",
-  "osm": "https://www.openstreetmap.org/node/663724821"
+  "osm": "https://www.openstreetmap.org/node/663724821",
+  "foto": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Bandama_Caldera_2.jpg/500px-Bandama_Caldera_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "autore": "W. Edlmeier",
+   "licenza": "CC BY 1.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Bandama_Caldera_2.jpg"
+  }
  },
  {
   "id": "t_pilancones",
@@ -1408,7 +1432,13 @@
   "lat": 28.053717,
   "lon": -15.691944,
   "bot": "https://t.me/grancabariantnbot?start=trek_tamadaba",
-  "osm": "https://www.openstreetmap.org/node/3993282487"
+  "osm": "https://www.openstreetmap.org/node/3993282487",
+  "foto": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2017-12-02_13-38-56_Pentax_JH_-_Parque_Natural_de_Tamadaba.jpg/500px-2017-12-02_13-38-56_Pentax_JH_-_Parque_Natural_de_Tamadaba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "autore": "Jan Helebrant",
+   "licenza": "CC BY-SA 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:2017-12-02_13-38-56_Pentax_JH_-_Parque_Natural_de_Tamadaba.jpg"
+  }
  },
  {
   "id": "t_palmita",
@@ -1441,7 +1471,13 @@
   "lat": 27.848747,
   "lon": -15.567563,
   "bot": "https://t.me/grancabariantnbot?start=trek_arteara_fataga",
-  "osm": "https://www.openstreetmap.org/node/274975691"
+  "osm": "https://www.openstreetmap.org/node/274975691",
+  "foto": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Barranco_de_Fataga_01%28js%29.jpg/500px-Barranco_de_Fataga_01%28js%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "autore": "Jerzy Strzelecki",
+   "licenza": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Barranco_de_Fataga_01(js).jpg"
+  }
  },
  {
   "id": "t_marteles",
@@ -1452,7 +1488,13 @@
   "lat": 27.957315,
   "lon": -15.532868,
   "bot": "https://t.me/grancabariantnbot?start=trek_marteles",
-  "osm": "https://www.openstreetmap.org/way/399625687"
+  "osm": "https://www.openstreetmap.org/way/399625687",
+  "foto": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Caldera_de_Los_Marteles%2C_view_01.jpg/500px-Caldera_de_Los_Marteles%2C_view_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "autore": "AndyScott",
+   "licenza": "CC0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Caldera_de_Los_Marteles,_view_01.jpg"
+  }
  },
  {
   "id": "t_doramas",
@@ -2931,6 +2973,12 @@
    "discesa": 456,
    "quota_max": 972,
    "fonte": "https://www.wikiloc.com/hiking-trails/caminho-santiago-das-canarias-maspalomas-san-bartolome-de-tirajana-115309771"
+  },
+  "foto": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Iglesia_de_San_Bartolom%C3%A9_de_Tirajana_-_Gran_Canaria.jpg/500px-Iglesia_de_San_Bartolom%C3%A9_de_Tirajana_-_Gran_Canaria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "autore": "H. Zell",
+   "licenza": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Bartolom%C3%A9_de_Tirajana_-_Gran_Canaria.jpg"
   }
  },
  {
@@ -2954,5 +3002,16 @@
   "lon": -15.415945,
   "bot": "https://t.me/grancabariantnbot?start=trek_vegueta_triana",
   "osm": "https://www.openstreetmap.org/way/31262487"
+ },
+ {
+  "id": "hotel_eo",
+  "nome": "eó Maspalomas Resort",
+  "tipo": "alloggio",
+  "icona": "🏨",
+  "zona": "Sud",
+  "lat": 27.756511,
+  "lon": -15.587549,
+  "bot": "https://t.me/grancabariantnbot?start=itinerario",
+  "osm": "https://www.openstreetmap.org/way/157418570"
  }
 ]
