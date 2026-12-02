@@ -3004,6 +3004,61 @@
   "osm": "https://www.openstreetmap.org/way/31262487"
  },
  {
+  "id": "pal_havana",
+  "nome": "Havana Gym Maspalomas",
+  "tipo": "palestra",
+  "icona": "🏋️",
+  "zona": "Sud",
+  "lat": 27.753765,
+  "lon": -15.59199,
+  "bot": "https://t.me/grancabariantnbot?start=palestre",
+  "osm": "https://www.google.com/maps/search/?api=1&query=27.753765,-15.59199"
+ },
+ {
+  "id": "pal_ozone",
+  "nome": "Ozone Gym (Holidayworld Maspalomas)",
+  "tipo": "palestra",
+  "icona": "🏋️",
+  "zona": "Sud",
+  "lat": 27.761351,
+  "lon": -15.593743,
+  "bot": "https://t.me/grancabariantnbot?start=palestre",
+  "osm": "https://www.google.com/maps/search/?api=1&query=27.761351,-15.593743"
+ },
+ {
+  "id": "pal_biceps",
+  "nome": "Biceps Gym",
+  "tipo": "palestra",
+  "icona": "🏋️",
+  "zona": "Sud",
+  "lat": 27.757421,
+  "lon": -15.579198,
+  "bot": "https://t.me/grancabariantnbot?start=palestre",
+  "osm": "https://www.google.com/maps/search/?api=1&query=27.757421,-15.579198"
+ },
+ {
+  "id": "pal_titan",
+  "nome": "Titan Gym Meloneras",
+  "tipo": "palestra",
+  "icona": "🏋️",
+  "zona": "Sud",
+  "lat": 27.739406,
+  "lon": -15.599348,
+  "bot": "https://t.me/grancabariantnbot?start=palestre",
+  "osm": "https://www.google.com/maps/search/?api=1&query=27.739406,-15.599348"
+ },
+ {
+  "id": "pal_culture",
+  "nome": "Culture Gym",
+  "tipo": "palestra",
+  "icona": "🏋️",
+  "zona": "Sud",
+  "lat": 27.762064,
+  "lon": -15.564039,
+  "bot": "https://t.me/grancabariantnbot?start=palestre",
+  "osm": "https://www.google.com/maps/search/?api=1&query=27.762064,-15.564039"
+ },
+ {
   "id": "hotel_eo",
   "nome": "eó Maspalomas Resort",
   "tipo": "alloggio",
