@@ -3048,6 +3048,17 @@
   "osm": "https://www.google.com/maps/search/?api=1&query=27.739406,-15.599348"
  },
  {
+  "id": "pal_beach",
+  "nome": "Beach Gym San Agustín",
+  "tipo": "palestra",
+  "icona": "🏋️",
+  "zona": "Sud",
+  "lat": 27.7686448,
+  "lon": -15.5484556,
+  "bot": "https://t.me/grancabariantnbot?start=palestre",
+  "osm": "https://www.google.com/maps/search/?api=1&query=27.7686448,-15.5484556"
+ },
+ {
   "id": "pal_culture",
   "nome": "Culture Gym",
   "tipo": "palestra",
@@ -3057,6 +3068,17 @@
   "lon": -15.564039,
   "bot": "https://t.me/grancabariantnbot?start=palestre",
   "osm": "https://www.google.com/maps/search/?api=1&query=27.762064,-15.564039"
+ },
+ {
+  "id": "pal_lopesan",
+  "nome": "Lopesan Costa Meloneras Resort (palestra)",
+  "tipo": "palestra",
+  "icona": "🏋️",
+  "zona": "Sud",
+  "lat": 27.737679,
+  "lon": -15.600361,
+  "bot": "https://t.me/grancabariantnbot?start=palestre",
+  "osm": "https://www.openstreetmap.org/way/129818180"
  },
  {
   "id": "hotel_eo",
